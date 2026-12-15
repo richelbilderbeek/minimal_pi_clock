@@ -16,6 +16,10 @@ nav:
     - Contributing: CONTRIBUTING.md
     - FAQ: faq.md
 
+# Count visitors per page with GoatCounter, see docs/javascripts/goatcounter.js
+extra_javascript:
+  - javascripts/goatcounter.js
+
 theme:
   name: material
   greetings: Welcome to the Minimal Pi Clock website
